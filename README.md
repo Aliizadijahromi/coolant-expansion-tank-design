@@ -77,7 +77,7 @@ The final plot shows a maximum of 5.03 MPa. That point is on the edge of a mount
 - `simulation/`: loads, mesh, stress and displacement plots
 - [`DFM.md`](DFM.md): moulding and welding review
 
-The large FEA result file (about 270 MB) is not included. The study is stored in the assembly and can be run again.
+The full FEA result file is in [`simulation/results/`](simulation/results/), split into two parts because of GitHub's file size limit. The steps to join and open it are in that folder. The study can also be run again from the assembly.
 
 ## Sources
 
